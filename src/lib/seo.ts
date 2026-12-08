@@ -108,7 +108,7 @@ export const seoPages = {
   home: {
     title: "Umzüge Landshut » Umzugsunternehmen & Umzugsfirma | LAF",
     description:
-      "★ 5.0 Sterne Umzugsunternehmen & Umzugsfirma in Landshut: Privatumzug, Firmenumzug, Montage & Entrümpelung zum Festpreis. Angebot in 4 Std. anfordern!",
+      "Umzüge in Landshut mit LAF: Ihre Umzugsfirma für Privat- und Firmenumzüge. Regionales Umzugsunternehmen zum Festpreis. Jetzt anfragen.",
     path: "/",
     keywords: [
       "Umzugsunternehmen Landshut",
